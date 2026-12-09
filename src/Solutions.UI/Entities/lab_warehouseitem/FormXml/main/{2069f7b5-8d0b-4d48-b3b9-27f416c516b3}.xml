@@ -44,6 +44,14 @@
                       </cell>
                     </row>
                     <row>
+                      <cell id="{21049FAE-EEE7-42A5-BEB0-C6B836640D22}" labelid="{A9EBFABA-6D45-4E6D-ADBE-24482BF54AAF}">
+                        <labels>
+                          <label description="Test Amount" languagecode="1033" />
+                        </labels>
+                        <control id="lab_testamount" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="lab_testamount" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
                       <cell id="{6DDEC8F1-F2D6-4636-93E7-56A59959F7D7}" labelid="{C6461531-B38D-458E-BE1C-964FE67A0508}">
                         <labels>
                           <label description="Location" languagecode="1033" />

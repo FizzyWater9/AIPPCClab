@@ -44,6 +44,14 @@
                       </cell>
                     </row>
                     <row>
+                      <cell id="{F3795AC8-C86D-41B3-9A8C-F9EBEB7274CE}" labelid="{11B2073D-B989-4873-BE4F-660D051787BF}">
+                        <labels>
+                          <label description="Minimum Amount" languagecode="1033" />
+                        </labels>
+                        <control id="lab_minimumamount" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="lab_minimumamount" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
                       <cell id="{21049FAE-EEE7-42A5-BEB0-C6B836640D22}" labelid="{A9EBFABA-6D45-4E6D-ADBE-24482BF54AAF}">
                         <labels>
                           <label description="Test Amount" languagecode="1033" />
